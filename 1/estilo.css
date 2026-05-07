@@ -1,0 +1,43 @@
+body {
+    background-color: #111;
+    color: rgb(248, 248, 248);
+}
+
+.hero {
+    background: linear-gradient(to right, #000, #b30000);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 1.1rem;
+}
+
+.card {
+    background-color: #aeaeae;
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+}

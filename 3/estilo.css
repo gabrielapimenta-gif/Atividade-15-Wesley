@@ -1,0 +1,48 @@
+body {
+    background-color: #919191;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background: linear-gradient(to right, #8b0000, #d62828);
+    color: white;
+    padding: 50px 20px;
+}
+
+.topo h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.preco {
+    color: #d62828;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}

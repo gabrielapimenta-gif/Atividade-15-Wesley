@@ -1,0 +1,38 @@
+body {
+    background: linear-gradient(to right, #000000, #b30000);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.form-box {
+    background-color: #1c1c1c;
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.form-control {
+    background-color: #2a2a2a;
+    border: none;
+    color: white;
+}
+
+.form-control:focus {
+    background-color: #2a2a2a;
+    color: white;
+    box-shadow: none;
+    border: 1px solid #dc3545;
+}
+
+.form-control::placeholder {
+    color: #bdbdbd;
+}
+
+.form-check-input:checked {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
